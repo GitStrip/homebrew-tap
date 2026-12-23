@@ -1,6 +1,6 @@
 cask "gitstrip" do
-  version "2.4.1"
-  sha256 "3ed46fb3de950e952a3aafeacf2923f4dd374985cac90f2692a2d151d3bddaa7"
+  version "2.4.2"
+  sha256 "b739d40f524d8d34b43222b32ab1ab18819bd949371f3d86fdb6ccafd2981f74"
 
   url "https://github.com/GitStrip/gitstrip/releases/download/v#{version}/GitStrip-#{version}.dmg"
   name "GitStrip"
